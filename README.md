@@ -3,7 +3,7 @@
 A focused NeoForge port of MiniHUD's structure bounding-box overlay for
 Minecraft 26.3.
 
-> 本模组由 Codex 完成 NeoForge 移植。
+> The NeoForge port was implemented with Codex.
 
 ## Preview
 
@@ -12,9 +12,9 @@ Minecraft 26.3.
 Source and issue tracker:
 https://github.com/JenderLuo/MC-structure-shape-overlay
 
-## Download / 下载 Mod
+## Download
 
-- [Download the latest release / 下载最新版](https://github.com/JenderLuo/MC-structure-shape-overlay/releases/latest)
+- [Download the latest release](https://github.com/JenderLuo/MC-structure-shape-overlay/releases/latest)
 
 This project intentionally implements only the structure overlay. It does not
 port MiniHUD's info lines, shape editor, light-level overlay, or other HUD
