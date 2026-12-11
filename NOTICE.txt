@@ -1,6 +1,6 @@
 MiniHUD Structures Neo
 
-Copyright (C) 2026 Codex contributors
+Copyright (C) 2026 JenderLuo
 
 This project is a focused NeoForge derivative of the structure bounding-box
 overlay from MiniHUD.

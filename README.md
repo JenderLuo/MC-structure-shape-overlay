@@ -3,13 +3,16 @@
 A focused NeoForge port of MiniHUD's structure bounding-box overlay for
 Minecraft 26.3.
 
+## Preview
+
+![Filled structure piece overlays](docs/images/filled-structures.png)
+
 Source and issue tracker:
 https://github.com/JenderLuo/MC-structure-shape-overlay
 
 ## Download / 下载 Mod
 
 - [Download the latest release / 下载最新版](https://github.com/JenderLuo/MC-structure-shape-overlay/releases/latest)
-- [Download v0.4.1 JAR / 下载 v0.4.1 Mod 文件](https://github.com/JenderLuo/MC-structure-shape-overlay/releases/download/v0.4.1/MiniHUD-Structures-Neo-0.4.1-mc26.3-neoforge26.3.0.119.jar)
 
 This project intentionally implements only the structure overlay. It does not
 port MiniHUD's info lines, shape editor, light-level overlay, or other HUD
@@ -52,8 +55,16 @@ when it is not wanted.
 
 ## Build
 
+Windows:
+
 ```powershell
 .\gradlew.bat build
+```
+
+Linux/macOS:
+
+```bash
+./gradlew build
 ```
 
 The output JAR is written to `build/libs/`.

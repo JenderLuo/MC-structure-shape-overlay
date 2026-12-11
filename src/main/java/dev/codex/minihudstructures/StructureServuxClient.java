@@ -31,6 +31,7 @@ public final class StructureServuxClient
     private static final int PACKET_C2S_STRUCTURES_REGISTER = 3;
     private static final int PACKET_C2S_STRUCTURES_UNREGISTER = 4;
     private static final int MAX_TRANSFER_BYTES = 16 * 1024 * 1024;
+    private static final long MAX_DECOMPRESSED_NBT_BYTES = 64L * 1024 * 1024;
     private static final int REQUEST_RETRY_TICKS = 100;
     private static final int MAX_REQUESTS = 3;
 
@@ -318,14 +319,14 @@ public final class StructureServuxClient
         {
             return NbtIo.readCompressed(
                     new ByteArrayInputStream(compressed),
-                    NbtAccounter.unlimitedHeap()
+                    NbtAccounter.create(MAX_DECOMPRESSED_NBT_BYTES)
             );
         }
         catch (Exception compressedException)
         {
             return NbtIo.read(
                     new DataInputStream(new ByteArrayInputStream(compressed)),
-                    NbtAccounter.unlimitedHeap()
+                    NbtAccounter.create(MAX_DECOMPRESSED_NBT_BYTES)
             );
         }
     }

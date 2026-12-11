@@ -7,9 +7,10 @@ modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
 credits="Structure overlay inspired by MiniHUD by masa and contributors"
-authors="Codex"
+authors="JenderLuo"
+logoFile="logo.png"
 description='''
-Client-side structure bounding boxes for Minecraft 26.3 on NeoForge.
+Client-side translucent structure piece overlays for Minecraft 26.3, with Servux multiplayer support.
 '''
 
 [[dependencies.${mod_id}]]
