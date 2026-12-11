@@ -1,0 +1,19 @@
+{
+  "key.categories.minihud_structures_neo": "MiniHUD 结构边界",
+  "key.minihud_structures_neo.toggle_overlay": "切换结构边界显示",
+  "message.minihud_structures_neo.enabled": "结构子部件显示：开",
+  "message.minihud_structures_neo.disabled": "结构子部件显示：关",
+  "message.minihud_structures_neo.servux_connected": "已连接 Servux 结构数据",
+  "message.minihud_structures_neo.servux_incompatible": "Servux 结构协议版本不兼容",
+  "message.minihud_structures_neo.servux_unavailable": "未检测到可用的 Servux 结构数据",
+  "minihud_structures_neo.configuration.title": "MiniHUD 结构边界",
+  "minihud_structures_neo.configuration.section.minihud_structures_neo.client.toml": "结构边界",
+  "minihud_structures_neo.configuration.section.minihud_structures_neo.client.toml.title": "结构边界",
+  "minihud_structures_neo.configuration.enabled": "显示结构子部件",
+  "minihud_structures_neo.configuration.renderThrough": "穿透方块显示",
+  "minihud_structures_neo.configuration.servuxEnabled": "使用 Servux 结构数据",
+  "minihud_structures_neo.configuration.fillColor": "子部件填充颜色",
+  "minihud_structures_neo.configuration.fillOpacity": "子部件透明度（%）",
+  "minihud_structures_neo.configuration.scanRadiusChunks": "扫描半径（区块）",
+  "minihud_structures_neo.configuration.updateIntervalTicks": "更新间隔（刻）"
+}

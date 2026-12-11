@@ -1,0 +1,19 @@
+{
+  "key.categories.minihud_structures_neo": "MiniHUD Structures Neo",
+  "key.minihud_structures_neo.toggle_overlay": "Toggle structure overlay",
+  "message.minihud_structures_neo.enabled": "Structure overlay: ON",
+  "message.minihud_structures_neo.disabled": "Structure overlay: OFF",
+  "message.minihud_structures_neo.servux_connected": "Servux structures connected",
+  "message.minihud_structures_neo.servux_incompatible": "Servux structures protocol is incompatible",
+  "message.minihud_structures_neo.servux_unavailable": "Servux structure data was not detected",
+  "minihud_structures_neo.configuration.title": "MiniHUD Structures Neo",
+  "minihud_structures_neo.configuration.section.minihud_structures_neo.client.toml": "Structure overlay",
+  "minihud_structures_neo.configuration.section.minihud_structures_neo.client.toml.title": "Structure overlay",
+  "minihud_structures_neo.configuration.enabled": "Show structure components",
+  "minihud_structures_neo.configuration.renderThrough": "Render through blocks",
+  "minihud_structures_neo.configuration.servuxEnabled": "Use Servux structure data",
+  "minihud_structures_neo.configuration.fillColor": "Component fill color",
+  "minihud_structures_neo.configuration.fillOpacity": "Component opacity (%)",
+  "minihud_structures_neo.configuration.scanRadiusChunks": "Scan radius in chunks",
+  "minihud_structures_neo.configuration.updateIntervalTicks": "Update interval in ticks"
+}

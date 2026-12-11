@@ -1,0 +1,24 @@
+MiniHUD Structures Neo
+
+Copyright (C) 2026 Codex contributors
+
+This project is a focused NeoForge derivative of the structure bounding-box
+overlay from MiniHUD.
+
+Original project:
+MiniHUD
+Copyright (C) masa and contributors
+https://github.com/sakura-ryoko/minihud
+Licensed under GNU Lesser General Public License v3.0.
+
+The original MiniHUD source was consulted for behavior and the relevant
+structure-bounds logic:
+- OverlayRendererStructures.java
+- StructureData.java
+- StructureType.java
+- DataStorage.java
+- ServuxStructuresHandler.java
+- ServuxStructuresPacket.java
+
+This modified derivative is also distributed under LGPL-3.0. Source code is
+provided with the project directory.
