@@ -1,5 +1,13 @@
 pluginManagement {
     repositories {
+        maven {
+            name = 'NeoForged'
+            url = 'https://maven.neoforged.net/releases'
+            content {
+                includeGroup 'com.google.code.gson'
+                includeGroupByRegex 'net\\.neoforged.*'
+            }
+        }
         gradlePluginPortal()
     }
 }
