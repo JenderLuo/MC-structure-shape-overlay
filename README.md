@@ -3,6 +3,8 @@
 A focused NeoForge port of MiniHUD's structure bounding-box overlay for
 Minecraft 26.3.
 
+> 本模组由 Codex 完成 NeoForge 移植。
+
 ## Preview
 
 ![Filled structure piece overlays](docs/images/filled-structures.png)
