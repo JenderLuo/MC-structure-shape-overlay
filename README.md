@@ -6,6 +6,11 @@ Minecraft 26.3.
 Source and issue tracker:
 https://github.com/JenderLuo/MC-structure-shape-overlay
 
+## Download / 下载 Mod
+
+- [Download the latest release / 下载最新版](https://github.com/JenderLuo/MC-structure-shape-overlay/releases/latest)
+- [Download v0.4.1 JAR / 下载 v0.4.1 Mod 文件](https://github.com/JenderLuo/MC-structure-shape-overlay/releases/download/v0.4.1/MiniHUD-Structures-Neo-0.4.1-mc26.3-neoforge26.3.0.119.jar)
+
 This project intentionally implements only the structure overlay. It does not
 port MiniHUD's info lines, shape editor, light-level overlay, or other HUD
 features.
